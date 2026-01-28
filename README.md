@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi 👋 I'm Aryan Jaiswal
 
-<!--
-**AryanJ6/AryanJ6** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Electronics & Computer Science student  
+💻 Interested in Open Source, Web Development, and Java  
+🌱 Currently preparing for Google Summer of Code (GSoC)
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Skills
+- HTML, CSS, JavaScript (Basics)
+- Java (Basics, DSA learning)
+- Git & GitHub
+
+---
+
+## 🛠️ What I’m working on
+- Improving my Java and DSA fundamentals
+- Contributing to open-source projects
+- Learning how large real-world codebases work
+
+---
+
+## 🌍 Open Source Goals
+- Make consistent contributions to beginner-friendly open-source projects
+- Apply for Google Summer of Code (GSoC)
+- Learn from experienced mentors and communities
+
+---
+
+## 📫 Connect with me
+- LinkedIn: https://www.linkedin.com/in/aryan-jaiswal-92368b295/
+- GitHub: https://github.com/AryanJ6
